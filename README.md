@@ -139,6 +139,7 @@ The lessons do not collect passwords or personal information.
   scanning, real-time protection, quarantine and security updates
 - [Part 28 — Advanced IT Reading Challenge](https://shrek696.github.io/DuckExplains-28/)
 - [Part 29 — Ultimate IT Final Exam](https://shrek696.github.io/DuckExplains-29/)
+- [Part 30 — Final Explainer Lesson: Cybersecurity](https://shrek696.github.io/DuckExplains-30/)
 
 ---
 
