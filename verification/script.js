@@ -48,6 +48,9 @@ function goToCard(number) {
 function showCard(number) {
   if (currentCard !== number) resetCard(cards[currentCard]);
   currentCard = number;
+  cards.forEach((card, index) => {
+    card.inert = index !== number;
+  });
   cards[number].classList.add("seen");
   dots.forEach((dot, index) => dot.classList.toggle("on", index === number));
   nextButton.hidden = number === cards.length - 1;
