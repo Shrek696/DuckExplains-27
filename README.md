@@ -133,6 +133,10 @@ The lessons do not collect passwords or personal information.
   password reuse, passphrases, password managers and MFA
 - [Part 24](https://shrek696.github.io/DuckExplains-24/): encryption,
   decryption, keys, symmetric and asymmetric encryption
+- [Part 25](https://shrek696.github.io/DuckExplains-25/): firewalls,
+  network traffic, ports, firewall rules and traffic directions
+- [Part 26](https://shrek696.github.io/DuckExplains-26/): antivirus,
+  scanning, real-time protection, quarantine and security updates
 
 ---
 
