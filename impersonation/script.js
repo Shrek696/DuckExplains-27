@@ -48,9 +48,6 @@ function goToCard(number) {
 function showCard(number) {
   if (currentCard !== number) resetCard(cards[currentCard]);
   currentCard = number;
-  cards.forEach((card, index) => {
-    card.inert = index !== number;
-  });
   cards[number].classList.add("seen");
   dots.forEach((dot, index) => dot.classList.toggle("on", index === number));
   nextButton.hidden = number === cards.length - 1;
@@ -73,6 +70,11 @@ cards.forEach((card) => cardWatcher.observe(card));
 nextButton.addEventListener("click", () => goToCard(currentCard + 1));
 
 addEventListener("keydown", (event) => {
+  if (event.key === "Tab" && !event.shiftKey && document.activeElement === feed) {
+    event.preventDefault();
+    cards[currentCard].querySelector("button, a").focus({ preventScroll: true });
+    return;
+  }
   const steps = { ArrowDown: 1, ArrowRight: 1, PageDown: 1, ArrowUp: -1, ArrowLeft: -1, PageUp: -1 };
   if (!steps[event.key]) return;
   event.preventDefault();
