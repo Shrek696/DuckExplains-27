@@ -138,6 +138,7 @@ The lessons do not collect passwords or personal information.
 - [Part 26](https://shrek696.github.io/DuckExplains-26/): antivirus,
   scanning, real-time protection, quarantine and security updates
 - [Part 28 — Advanced IT Reading Challenge](https://shrek696.github.io/DuckExplains-28/)
+- [Part 29 — Ultimate IT Final Exam](https://shrek696.github.io/DuckExplains-29/)
 
 ---
 
